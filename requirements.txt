@@ -1,0 +1,14 @@
+Flask
+Flask-Cors
+Flask-SQLAlchemy
+Flask-Migrate
+SQLAlchemy
+python-dotenv
+PyJWT
+Werkzeug
+psycopg2-binary
+google-generativeai
+gunicorn
+alembic
+requests
+supabase
